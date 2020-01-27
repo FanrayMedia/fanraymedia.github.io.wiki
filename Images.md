@@ -1,4 +1,9 @@
-# README and Home
+# README
+
+![](img/readme/post-composer.png)
+![](img/readme/clarity-theme.png)
+
+# Home
 
 ![](img/home/post-composer.png)
 ![](img/home/clarity-theme.png)
