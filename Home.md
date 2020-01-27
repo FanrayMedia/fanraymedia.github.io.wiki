@@ -1,4 +1,4 @@
-Source for home.
+# Source for Home
 
 ```html
 <style>
@@ -46,43 +46,43 @@ Source for home.
   <!--Slides-->
   <div class="carousel-inner" role="listbox">
     <div class="carousel-item active">
-      <img class="d-block w-100" src="https://user-images.githubusercontent.com/633119/73198997-e5c98100-40e8-11ea-98c7-e72ff7ff7d04.png" alt="Post Composer">
+      <img class="d-block w-100" src="https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/home/post-composer.png" alt="Post Composer">
       <div class="carousel-caption">
         <h3 class="h3-responsive">Post Composer</h3>
       </div>
     </div>
     <div class="carousel-item">
-      <img class="d-block w-100" src="https://user-images.githubusercontent.com/633119/73199013-ee21bc00-40e8-11ea-83f3-0b6e71291589.png" alt="Clarity Theme">
+      <img class="d-block w-100" src="https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/home/clarity-theme.png" alt="Clarity Theme">
       <div class="carousel-caption">
         <h3 class="h3-responsive">Clarity Theme</h3>
       </div>
     </div>
     <div class="carousel-item">
-      <img class="d-block w-100" src="https://localhost:44381/media/blog/2020/01/posts.png" alt="Blog Posts">
+      <img class="d-block w-100" src="https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/home/posts.png" alt="Blog Posts">
       <div class="carousel-caption">
         <h3 class="h3-responsive">Blog Posts</h3>
       </div>
     </div>
     <div class="carousel-item">
-      <img class="d-block w-100" src="https://localhost:44381/media/blog/2020/01/page-composer.png" alt="Page Composer">
+      <img class="d-block w-100" src="https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/home/page-composer.png" alt="Page Composer">
       <div class="carousel-caption">
         <h3 class="h3-responsive">Page Composer</h3>
       </div>
     </div>
     <div class="carousel-item">
-      <img class="d-block w-100" src="https://localhost:44381/media/blog/2020/01/media-gallery.png" alt="Media Gallery">
+      <img class="d-block w-100" src="https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/home/media-gallery.png" alt="Media Gallery">
       <div class="carousel-caption">
         <h3 class="h3-responsive">Media Gallery</h3>
       </div>
     </div>
     <div class="carousel-item">
-      <img class="d-block w-100" src="https://localhost:44381/media/blog/2020/01/navigation.png" alt="Site Navigation">
+      <img class="d-block w-100" src="https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/home/navigation.png" alt="Site Navigation">
       <div class="carousel-caption">
         <h3 class="h3-responsive">Site Navigation</h3>
       </div>
     </div>
     <div class="carousel-item">
-      <img class="d-block w-100" src="https://localhost:44381/media/blog/2020/01/widgets.png" alt="Widgets">
+      <img class="d-block w-100" src="https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/home/widgets.png" alt="Widgets">
       <div class="carousel-caption">
         <h3 class="h3-responsive">Widgets</h3>
       </div>
