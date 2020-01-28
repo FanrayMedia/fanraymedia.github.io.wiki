@@ -1,27 +1,31 @@
-# README
+# Images for Fanray
 
-![](img/readme/post-composer.png)
-![](img/readme/clarity-theme.png)
+- [README](#readme)
+- [Home](#home)
 
-# Home
+## README
 
-![](img/home/post-composer.png)
-![](img/home/clarity-theme.png)
-![](img/home/posts.png)
-![](img/home/page-composer.png)
-![](img/home/media-gallery.png)
-![](img/home/navigation.png)
-![](img/home/widgets.png)
+![Post Composer](img/readme/post-composer.png)
+![Clarity Theme](img/readme/clarity-theme.png)
 
-# Docs
+## Home
 
-## Getting Started
+![Post Composer](img/home/post-composer.png)
+![Clarity Theme](img/home/clarity-theme.png)
+![Posts](img/home/posts.png)
+![Page Composer](img/home/page-composer.png)
+![Media Gallery](img/home/media-gallery.png)
+![Navigation](img/home/navigation.png)
+![Widgets](img/home/widgets.png)
 
-![](img/getting-started/blog-setup.png)
-![](img/getting-started/disqus-shortname.png)
+## Docs
 
+### Getting Started
 
-## Deploy to Azure
+![Blog Setup](img/getting-started/blog-setup.png)
+![Disqus Shortname](img/getting-started/disqus-shortname.png)
 
-![](img/deploy-to-azure/appservice-defaultconnection.png)
-![](img/deploy-to-azure/blob-connstr-appinsights-key.png)
+### Deploy to Azure
+
+![AppService Default Connection](img/deploy-to-azure/appservice-defaultconnection.png)
+![Blob ConnStr and AppInsights Key](img/deploy-to-azure/blob-connstr-appinsights-key.png)
