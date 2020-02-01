@@ -6,7 +6,7 @@ You can create blog posts with **Post Composer** or **Open Live Writer**. Posts 
 
 The composer is consisted of three parts, **Editor**, **Topbar** and **Sidebar**.
 
-![Post Composer](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/postss/post-composer.png "Post Composer")
+![Post Composer](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/posts/post-composer.png "Post Composer")
 
 ## Editor
 
@@ -108,7 +108,7 @@ Some usage tips and things to be aware when posting with OLW.
 
 Note: I found that OLW does not always output correct HTML.
 
-![Open Live Writer](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/postss/olw.png "Open Live Writer")
+![Open Live Writer](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/posts/olw.png "Open Live Writer")
 
 # Categories
 
