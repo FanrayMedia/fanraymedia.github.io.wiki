@@ -15,7 +15,7 @@ Clone the [repo](https://github.com/FanrayMedia/Fanray "Clone the repo from GitH
 - **VS2019**: open `Fanray.sln`, make sure `Fan.WebApp` is the startup project, Ctrl + F5
 - **Command line**: do the following, then go to http://localhost:5001
 
- ```text
+```bash
 cd <sln folder>
 dotnet restore
 cd src/Core/Fan.WebApp
@@ -69,4 +69,4 @@ Out of box you'd find the following in `appsettings.Production.json`
 }
 ```
 
-<span style="float: right;padding: 30px 0;font-weight:bold">[[Deploy to Azure]] →</span>
+<span class="next">[[Deploy to Azure]]</span>
