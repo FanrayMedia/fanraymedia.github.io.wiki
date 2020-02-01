@@ -1,6 +1,6 @@
 The Media Gallery shows you all the uploaded images on the site.
 
-![Media Gallery](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/home/media-gallery.png "Media Gallery")
+![Media Gallery](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/media-gallery/media-gallery.png "Media Gallery")
 
 You can add more by drag and drop or upload.  You can update their information like description and caption.  The **Caption** of an image is particularly useful for the editor automatically put the caption if there is one under the image.  
 
