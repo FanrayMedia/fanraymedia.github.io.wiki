@@ -9,12 +9,12 @@ Plugins can be turned on or off and have settings that can be set by end users. 
 A typical plugin has the following,
 
 - **Plugin manifest** file `plugin.json`
-- **Plugin class** that derives from the base `Plugin.cs` which stores the plugin's settings and UI related information
+- **Plugin class** that derives from `Plugin.cs` which contains the plugin's settings and UI related information
 - **Plugin UI** (optional)
   - **Client artifacts** such as CSS, images, JavaScript, SCSS etc. You can use whatever client-side technologies you want
   - The **wwwroot** folder that contains the output of the client artifacts
   - **Server side components** which outputs the actual view
-- **Plugin settings** (optional) are used by end users to configure the plugin, they are in a Razor Page placed in the plugin project's `Manage > Plugins` folder
+- **Plugin settings** (optional) a Razor Page used by the Admin Panel for users to configure the plugin's settings
 - **Event handlers** (optional) that handle events fired by the main app
 
 ![Plugin Flow](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/plugin/plugin-flow.png "Plugin Flow")
@@ -64,7 +64,7 @@ A plugin project is a Razor Class Library, the `.csproj` file looks like below. 
 
 # Plugin Manifest File
 
-Each plugin requires a manifest file named `plugin.json` to be at the root of the plugin project. The system loads the plugin based on this file, here is ForkMeRibbon's manifest file.
+Each plugin requires a manifest file named `plugin.json` to be at the root of the plugin project. The system loads the plugin based on this file, here is **ForkMeRibbon** plugin's manifest file.
 
 ```json
 {

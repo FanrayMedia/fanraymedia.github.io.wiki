@@ -4,12 +4,13 @@
 
 Designers can fully customize Fanray's public facing site through a theme. A theme is consisted of the following,
 
-- **Client artifacts** such as CSS, images, JavaScript, SCSS etc. You can use whatever client-side technologies you want.
-- A set of **Razor Views** i.e. .cshtml files in Views folder.
-- The theme manifest **theme.json**.
-- The **wwwroot** folder that contains the output client resources.
-- A C# class that derives from the base **Theme.cs** which stores your particular theme's options.
-- The **theme.png**, a 1200 x 800 image placed under wwwroot folder.
+- **Theme manifest** file `theme.json`
+- **Theme class** that derives from the base `Theme.cs` which stores your particular theme's options
+- **Theme UI**
+  - **Client artifacts** such as CSS, images, JavaScript, SCSS etc. You can use whatever client-side technologies you want
+  - The **wwwroot** folder that contains the output client artifacts
+  - **Razor Views** the .cshtml files in Views folder
+- **Thumb image** named `theme.png` which is 1200 x 800 placed under wwwroot folder
 
 Let's take a look at the default _Clarity_ theme.
 
@@ -162,7 +163,7 @@ The `pageLayouts` property of the `theme.json` represents the different layouts 
       "name": "Multipage",
       "description": "For pages with child pages, e.g. documentation pages"
     }
-  ],  
+  ],
   ...
 ```
 
@@ -174,9 +175,7 @@ These layouts are in the Views/Shared folder `_PageLayout1.cshtml`, `_PageLayout
 
 ## Widget Areas
 
-The `widgetAreas` property in the `theme.json` represents the Widget Areas designers want to use on their theme, the end users will then drag and drop widgets to these areas. The designer decides what and how many areas she wants and where to place them on her theme.
-
-There are two kinds of widget areas, **System Defined** and **Theme Defined**, see [[Widget]] for more information. For example, all the areas Clarity theme is using are System Defined areas in which case the `id` has pre-defined values, the `name` can be anything which is just used to display on **Admin Panel > Widgets** as a guide to users.
+The `widgetAreas` property in the `theme.json` represents the Widget Areas designers want to use on their theme. Designers are free to decide what and how many areas they want and where to place them on their theme. For example, the Clarity theme is using four areas.
 
 ```json
   ...
@@ -201,7 +200,50 @@ There are two kinds of widget areas, **System Defined** and **Theme Defined**, s
   ...
 ```
 
-Using System Defined areas has the advantage of maintaining existing widgets when user switches to a different theme. The System Defined areas try to cover common scenarios, but designers still have the freedom to create whatever widget areas, i.e. Theme Defined areas, they want and place these anywhere they want.
+The `id` property is used by the designers to put a particular area inside their theme, for example in Clarity theme's `_BlogPostLayout.cshtml`, there is a sidebar next to the blog's main content. Each Widget Area renders out a `div` html.
+
+```html
+<div class="row">
+    <div class="col-md-9 blog-main">
+        @RenderBody()
+    </div>
+    <aside class="col-md-3">
+        <widget-area id="blog-sidebar1" />
+    </aside>
+</div>
+```
+
+The areas specified in the theme manifest will show up in **Admin Panel > Widgets**. The `name` property is purely suggestive and can be anything, it's used as a guide in the Admin Panel for users to drag and drop widgets to these areas.
+
+![Widget Areas](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/theme/widget-areas.png "Widget Areas")
+
+There are two kinds of widget areas, **System Defined** and **Theme Defined**.
+
+### System Defined Areas
+
+Fanray pre-defines a set of areas for commonly used scenarios, like sidebars and footers etc.  System Defined areas have the advantage of maintaining the areas' existing widgets when user switches themes.
+
+For System Defined areas, the `id` property has pre-defined values, they include the following
+
+- **blog-sidebar1** intends to be the primary sidebar for posts when theme has only 1 sidebar
+- **blog-sidebar2** intends to be the secondary sidebar for posts when theme supports 2 sidebars
+- **blog-before-post** intends to show up before a single blog post
+- **blog-after-post** intends to show up after a single blog post
+- **blog-before-post-list** intends to show up before a list of blog post, like on the index page
+- **blog-after-post-list** intends to show up after a list of blog post, like on the index page
+- **page-sidebar1**  intends to be the primary sidebar for pages when theme has only 1 sidebar
+- **page-sidebar2** intends to be the secondary sidebar for pages when theme supports 2 sidebars
+- **page-before-content** intends to show up before a page main content
+- **page-after-content** intends to show up after a page main content
+- **footer1** site footer
+- **footer2** when site footer has two columns
+- **footer3** when site footer has three columns
+
+Using System Defined areas has the advantage of maintaining existing widgets when user switches to a different theme.
+
+### Theme Defined Areas
+
+While the System Defined areas try to cover common scenarios, designers still have the freedom to create whatever widget areas, i.e. Theme Defined areas, they want and place these anywhere they want.
 
 For example, a designer could add the following to the `widgetAreas` array, the `id` value here is given by the designer.
 
