@@ -1,4 +1,4 @@
-Site Navigation helps your visitors find your content. This is done by drag-droping __Navs__ to one or more **Menus** defined in your **theme**. Futhermore, you can decide which Nav to show as your **Site Home**.
+Site Navigation helps visitors navigate your site content. The navigation is created by drag and drop **Navs** to **Menus** defined in the **[Theme Manifest](/docs/theme#Theme%20Manifest%20File)**. The **Site Home** can be assigned to any Navs.
 
 ![Site Navigation](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/navigation/navigation.png "Site Navigation")
 
@@ -11,9 +11,9 @@ Site Navigation helps your visitors find your content. This is done by drag-drop
 
 **Site Home** is the root of your site.
 
-**Menus** are define in `theme.json`, for example
+**Menus** are define in the `theme.json` (see [Theme Manifest](/docs/theme#Theme%20Manifest%20File)), for example
 
-```javascript
+```json
 "menus": [
     {
       "id": "menu1",
@@ -24,3 +24,5 @@ Site Navigation helps your visitors find your content. This is done by drag-drop
 ```
 
 The theme designer decides how many menus her theme should have and where to place them.
+
+⚠️ If you delete or revert back to draft on a published page that is shown on the navigation menu, it will be automatically removed from the menu. Once you publish the page you have to manually add it back.
