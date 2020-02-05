@@ -321,3 +321,6 @@ To demostrate events, let's take a look at the **Shortcodes** plugin. This plugi
 Right before the blog renders a post or list of posts it raises a `ModelPreRender<T>` event. The Shortcodes plugin handles these events and massages the html before the post is finally rendered out to the client.
 
 ![Plugin Events](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/plugin/plugin-events.png "Plugin Events")
+
+<span class="prev">[[Theme]]</span>
+<span class="next">[[Widget]]</span>

@@ -1,4 +1,4 @@
-Microsoft Azure provides many options to host and deploy a web application, this document talks about hosting Fanray on **Azure App Service**, creating all resources through **Azure Portal** and deploy the app using **Visual Studio**.
+Microsoft Azure provides many options to host and deploy a web application, this document talks about hosting Fanray on **Azure App Service** and deploy using **Visual Studio**.
 
 [TOC]
 

@@ -287,3 +287,6 @@ The widget view is put on the theme's through a tag helper, like this
 The tag helper will load the widget's view component and the view component will load the Razor view.
 
 ![Widgets on Theme](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/widget/widget-theme.png "Widgets on Theme")
+
+<span class="prev">[[Plugin]]</span>
+<span class="next">[[Data]]</span>

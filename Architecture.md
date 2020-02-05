@@ -1,4 +1,4 @@
-Fanray is designed with some common architectural patterns, it aims to be extensible, maintainable and testable.
+Fanray is built with common architectural patterns, it's designed to *extensible*, *maintainable* and *testable* so that others could easily get on, expand and create their own applications.
 
 [TOC]
 
@@ -6,7 +6,7 @@ Fanray is designed with some common architectural patterns, it aims to be extens
 
 > [Extensible design](https://en.wikipedia.org/wiki/Extensibility#Extensible_design) in software engineering is to accept that not everything can be designed in advance. A light software framework which allows for changes is provided instead. - _Wikipedia_
 
-Fanray's extensible design allows you to create _plugins_, _themes_ and _widgets_, it also provides basic infrastructure for building your own _applications_.
+The extensible design allows you to create _plugins_, _themes_ and _widgets_, it also provides the basic infrastructure for building your own _applications_.
 
 ![Extensible Architecture](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/architecture/extensible.png "Extensible Architecture")
 
@@ -24,7 +24,7 @@ Fanray uses a common [Multitier architecture](https://en.wikipedia.org/wiki/Mult
 
 ![Multitier Architecture](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/architecture/n-tier.png "Multitier Architecture")
 
-- **Client**: You can interact with Fanray using either a browser, see [[Composer]], or with a client that supports _MetaWeblog API_, such as [Open Live Writer](http://openlivewriter.org/).
+- **Client**: You can interact with Fanray using either a browser or desktop clients that supports _MetaWeblog API_, such as Open Live Writer.
 
 - **Web**: The __Public Site__ is a themed ASP.NET Core MVC app. It utilizes the _Skinny Controllers, Fact Models and Dumb Views_ principle to make the controllers very light on logic, the views focused mainly on presenting data, and the services centralized with business rules. The __Admin Panel__ leverages on ASP.NET Core Razor Pages, Vue.js and Vuetify.js to provide a _mini-SPAs_ application that is easily extensible to support extension setting pages.
 
@@ -42,7 +42,9 @@ The folder sturcture is self-explanatory, the Core folder contains the key libra
 
 | Core Folder | Description |
 | :-- | :-- |
-| Fan | Base class lib |
-| Fan.Blog | The blog application |
+| Fan | Core app that provides common services |
+| Fan.Blog | The blog app |
 | Fan.Web | Web infrastructure |
-| Fan.WebApp  | Web application |
+| Fan.WebApp  | Web application that hosts everything |
+
+<span class="next">[[Theme]]</span>

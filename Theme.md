@@ -10,7 +10,7 @@ Designers can fully customize Fanray's public facing site through a theme. A the
   - **Client artifacts** such as CSS, images, JavaScript, SCSS etc. You can use whatever client-side technologies you want
   - The **wwwroot** folder that contains the output client artifacts
   - **Razor Views** the .cshtml files in Views folder
-- **Thumb image** named `theme.png` which is 1200 x 800 placed under wwwroot folder
+- **Thumb image** named `theme.png` which is 1200 x 900 placed under wwwroot folder
 
 Let's take a look at the default _Clarity_ theme.
 
@@ -303,3 +303,6 @@ There are two CSS files need attention `styles.css` and `content.css`.  All Fanr
 
 - **style.css**: the theme styles for the public facing site.
 - **content.css**: the content styles for the editor, it includes **typography** and the **content width** from the theme styles. This CSS file enables users to see the exact content style while composing their post.
+
+<span class="prev">[[Architecture]]</span>
+<span class="next">[[Plugin]]</span>

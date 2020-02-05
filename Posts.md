@@ -1,6 +1,8 @@
-You can create blog posts with **Post Composer** or **Open Live Writer**. Posts are either **Published** or in **Drafts**,  they are **Categorized** and can be **Tagged**.
-
 [TOC]
+
+# Overview
+
+Blog posts can be created with the **Post Composer** or **Open Live Writer**. Posts are either **Published** or in **Drafts**, they are **Categorized** and can be **Tagged**. Categories are used to simulate multi-blog scenario and can be assigned to the **Site Navigation**.
 
 # Post Composer
 

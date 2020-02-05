@@ -75,3 +75,6 @@ To start at a certain point in the video, convert the time of that point from mi
 [code lang=text]
 [youtube https://www.youtube.com/watch?v=MNor4dYXa6U&start=75]
 [/code]
+
+<span class="prev">[[SEO]]</span>
+<span class="next">[[Architecture]]</span>

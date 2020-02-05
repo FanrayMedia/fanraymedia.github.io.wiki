@@ -98,3 +98,6 @@ The `Core_` prefixed tables are provided by [Asp.net Core Identity](https://docs
 # Repositories
 
 The data access layer uses [Repository Pattern](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/infrastructure-persistence-layer-design "Repository Pattern"). It provides a `IRepository<T>` interface and `EntityRepository<T>` base class that implements that interface with default implementations on common CRUD operations. Each individual repository can override these methods and provide additional methods.
+
+<span class="prev">[[Widget]]</span>
+<span class="next">[[Settings]]</span>

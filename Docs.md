@@ -30,6 +30,8 @@ Database is created for you on app initial launch. Below is the default connecti
 },
 ```
 
+⚠️ The 404 page is only displayed in Production when an invalid URL is accessed, in Development the developer exception page is shown.
+
 # Site Setup
 
 ## Create your blog

@@ -6,3 +6,6 @@ Fanray provides a **Main Feed** for your blog as well as each individual **Blog 
 You can display your RSS feeds to vistors through the **Social Icons Widget** where you can add and type in whatever links you want.
 
 ![Social Icons Widget](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/rss/social-icons-widget.png "Social Icons Widget")
+
+<span class="prev">[[Navigation]]</span>
+<span class="next">[[SEO]]</span>

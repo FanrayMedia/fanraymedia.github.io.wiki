@@ -1,4 +1,4 @@
-Site Navigation helps visitors navigate your site content. The navigation is created by drag and drop **Navs** to **Menus** defined in the **[Theme Manifest](/docs/theme#Theme%20Manifest%20File)**. The **Site Home** can be assigned to any Navs.
+Site Navigation helps visitors navigate your site content. The navigation is created by drag and drop **Navs** to **Menus** defined in the **[Theme Manifest](/docs/theme#Theme%20Manifest%20File)**. The **Site Home** can be set to any Navs.
 
 ![Site Navigation](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/navigation/navigation.png "Site Navigation")
 
@@ -25,4 +25,7 @@ Site Navigation helps visitors navigate your site content. The navigation is cre
 
 The theme designer decides how many menus her theme should have and where to place them.
 
-⚠️ If you delete or revert back to draft on a published page that is shown on the navigation menu, it will be automatically removed from the menu. Once you publish the page you have to manually add it back.
+⚠️ When you delete or revert back to draft of a published page that is shown on the navigation menu, it will be automatically removed from the menu. Once you publish the page again you have to manually add it back. Similarly when you delete a blog category that is shown on the navigation menu, it will be automatically removed from the menu.
+
+<span class="prev">[[Media Gallery]]</span>
+<span class="next">[[RSS]]</span>

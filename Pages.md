@@ -1,10 +1,12 @@
-You can create pages with **Page Composer**. Pages are hierarchical and maximum two levels deep, so a page is either a parent or a child. They can be either **Published** or in **Draft**. Only published pages are visible to the public; if a parent is a draft then none of its children will be visible to the public.
-
 [TOC]
+
+# Overview
+
+Pages are hierarchical and maximum two levels deep. They are either **Published** or in **Draft** and are composed with **Page Composer**. Only published pages are visible to the public, if a parent page is a draft then none of its children will be visible to the public. Pages can have different layouts provided by the site theme. Parent pages can be asigned to **Site Navigation**, parent pages with children will also have **Page Navigation**.
 
 # Page Composer
 
-The composer is consisted of three parts, **Editor**, **Topbar** and **Sidebar**.
+The Page Composer is consisted of three parts the **Editor**, **Topbar** and **Sidebar**.
 
 ![Page Composer](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/pages/page-composer.png "Page Composer")
 
@@ -71,7 +73,12 @@ Theme designers can create different layouts for pages to suit different scenari
 
 Unlike the Post Composer, on the Sidebar you do not see Slug input for URL. A page's URL is calculated from its title. Page URLs come right after the site root. The page title must be unique from its siblings.
 
-
 # Page Navigation
 
-A parent page with at least one child will have the ability to create a page navigation, like the one shown on **Docs**. Make sure you have the Page Navigation [widget](/admin/widgets ""widget"") in the according sidebar area.
+A parent page with at least one child will have the ability to create a page navigation, like the one shown here on the sidebar of **Docs**. Make sure you have the **PageNavigation** widget placed in the according sidebar area. The page navigation has its own editor, and a special double square brackets that surrounds  page titles are used as links.
+
+![Page Navigation](https://raw.githubusercontent.com/wiki/FanrayMedia/fanraymedia.github.io/img/pages/page-navigation.png "Page Navigation")
+
+
+<span class="prev">[[Posts]]</span>
+<span class="next">[[Media Gallery]]</span>
